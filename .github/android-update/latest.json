@@ -1,9 +1,9 @@
 {
     "applicationId": "ro.gametrack.betamovies",
-    "versionCode": 11,
-    "versionName": "1.0.10",
+    "versionCode": 12,
+    "versionName": "1.0.11",
     "minSdk": 23,
-    "apkUrl": "https://github.com/boyfromhell/betamovies/releases/download/android-latest/BetaMovies-1.0.10.apk",
-    "size": 1296325,
-    "sha256": "3b24b19d57ff3b18878a9fa754cd834b846247d5824e9f276b922c5425f3314e"
+    "apkUrl": "https://github.com/boyfromhell/betamovies/releases/download/android-latest/BetaMovies-1.0.11.apk",
+    "size": 172877,
+    "sha256": "15b12dc19d9d56f2c4c9247c667eac71c6459c9d3b268c08429e3961334b2b92"
 }
